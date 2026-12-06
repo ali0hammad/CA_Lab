@@ -1,7 +1,7 @@
 import random
 import math
 
-
+#evalauation works
 def dist(a, b, m="euclidean"):
     if m == "manhattan":
         total = 0
